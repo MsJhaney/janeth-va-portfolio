@@ -1,0 +1,5 @@
+Client ID,Client Name,Email (Fictional),Inquiry Type,Date Received,Status,Next Follow-up,Notes
+DEMO-001,Alex Morgan,alex.morgan@example.com,Service inquiry,2026-04-06,New,2026-04-07,Send service overview
+DEMO-002,Jamie Rivera,jamie.rivera@example.com,Consultation booking,2026-04-06,Scheduled,2026-04-13,Send appointment reminder
+DEMO-003,Taylor Reed,taylor.reed@example.com,Pricing question,2026-04-05,Awaiting response,2026-04-08,Follow up if no reply
+DEMO-004,Casey Brooks,casey.brooks@example.com,General inquiry,2026-04-04,Completed,,Response sent
