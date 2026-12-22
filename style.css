@@ -22,3 +22,22 @@
         height: 360px;
     }
 }
+.profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center top;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .profile-photo {
+        max-width: 100%;
+        height: auto;
+    }
+}
